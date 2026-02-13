@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SentimentModel_ConsoleApp1/SentimentModel_ConsoleApp1.csproj" />
+  <Project Path="MyMLApp.csproj" />
+</Solution>
